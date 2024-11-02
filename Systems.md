@@ -9,3 +9,6 @@ In this mod two key terms are used, Battles and Rematches, Battles are the first
 ## Messages  
 
 ## Special unlock items
+### Barrier
+If a barrier is set as the unlock item for a battle or rematch, the battle or rematch must be enabled via commands.   
+the barrier will not show up as a valid item if set as the unlock item and will hide the unlock button completely.  
