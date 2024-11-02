@@ -11,4 +11,7 @@
 
 ## npctc  
    -> `interact [trainer ID] [player] [entity]` - the central command that enables the mod to work, if you want to have a player interact with an npc trigger this command. The entity will be the entity that battles are started with (i.e. where pokemon are thrown from, and where the abandon system will default to if there is no teleport locations set)  
-
+   -> `battle_win [trainer ID] [player] [entity]` - trigger this when the player wins the battle associated with this trainer  
+   -> `battle_lose [trainer ID] [player] [entity]` - trigger this when the plater loses the battle associated with this trainer  
+   -> `rematch_win [trainer ID] [player] [entity]` - trigger this when the player wins a rematch associated with this trainer  
+   -> `rematch_lose [trainer ID] [player] [entity]` - trigger this when the player loses a rematch associated with this trainer  
