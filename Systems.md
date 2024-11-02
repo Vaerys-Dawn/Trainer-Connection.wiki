@@ -18,15 +18,12 @@ Abandonment will teleport the entity to the trainer's home location and trigger 
 ## Messages  
 A trainer will have multiple messages that it can send based on various states the trainer can be in, the following will explain when each message will be sent and where.  
   
-- **locked \*** - will be sent if the battle or rematch available to the trainer is locked.  
-- **welcome \*** - displayed if the player has not attempted the battle or rematch yet and no other criteria have been met.  
-- **pre_battle \#** - displayed before the first attempt for the battle/rematch
-- 
-      "welcome": "Alright, rematch time, lets get this battle started.",
-      "pre_battle": "Lets go, I'm not going to hold back this time.",
-      "reattempt": "Back again for another go? give it your best.",
-      "lose": "Awww, want to try again?",
-      "win": "Nice work! You really are strong.",
-      "post_win": "See you around for another battle okay?",
-      "busy": "Come back later okay, I'm fighting someone.",
-      "abandoned": "Was I too much for you? Come back when you're stronger ok?"
+- **locked \*** - displayed if the battle or rematch available to the trainer is locked.  
+- **welcome \*** - displayed if the player has not attempted the match yet and no other criteria have been met.  
+- **pre_battle \*\*** - sent before the first attempt for the match.  
+- **reattempt \*\*** - sent before every subsequent attempt for the match. (this will be reset and pre_battle will be shown after each win)  
+- **lose \*\*** - sent if the player loses the match.  
+- **win \*\*** - sent if the player wins the match.  
+- **post win\*** - displayed after the player has one a battle and they are not able to start another battle.  
+- **busy\*** - displayed if a battle is already underway for this trainer.  
+- **abandoned\*\*** - sent if the player triggers the trainer's abandon condition.  
