@@ -10,5 +10,5 @@
    -> `generate_template` - generates a default template file in your modpack's folder  
 
 ## npctc  
-   -> `interact [trainer ID] [player] [entity]` - the central command that enables the mod to work, if you want to have a player interact with an npc trigger this command  
+   -> `interact [trainer ID] [player] [entity]` - the central command that enables the mod to work, if you want to have a player interact with an npc trigger this command. The entity will be the entity that battles are started with (i.e. where pokemon are thrown from, and where the abandon system will default to if there is no teleport locations set)  
 
