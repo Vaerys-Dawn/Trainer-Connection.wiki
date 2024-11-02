@@ -9,6 +9,6 @@
    -> `disable_all_rematches [trainer ID]` - disables all rematches for this trainer  
    -> `generate_template` - generates a default template file in your modpack's folder  
 
-npctc
-   -> interact [trainer ID] [player] [entity] - 
+## npctc  
+   -> interact [trainer ID] [player] [entity] - the central command that enables the mod to work, if you want to have a player interact with an npc trigger this command  
 
