@@ -16,4 +16,14 @@ Abandonment will occur when a trainer leaves a 50-block radius around either the
   
 Abandonment will teleport the entity to the trainer's home location and trigger the `abandoned_command` presented in the trainer's config.  
 ## Messages  
-
+A trainer will have multiple messages that it can send based on various states the trainer can be in, the following will explain when each message will be sent and where.  
+  
+- "locked": "You'll need to charge your VS Seeker to battle me.",
+      "welcome": "Alright, rematch time, lets get this battle started.",
+      "pre_battle": "Lets go, I'm not going to hold back this time.",
+      "reattempt": "Back again for another go? give it your best.",
+      "lose": "Awww, want to try again?",
+      "win": "Nice work! You really are strong.",
+      "post_win": "See you around for another battle okay?",
+      "busy": "Come back later okay, I'm fighting someone.",
+      "abandoned": "Was I too much for you? Come back when you're stronger ok?"
