@@ -5,7 +5,7 @@ Abandonment will occur when a trainer leaves a 50-block radius around either the
   
 Abandonment will teleport the entity to the trainer's home location and trigger the `abandoned_command` presented in the trainer's config.  
 ## Battles vs Rematches  
-in this mod two key terms are used, Battles and Rematches, Battles are the first battle the player attempts with each trainer and can only be won once, once that battle has been won, if there is a rematch enabled on that trainer, the rematch will become available, otherwise no further battles can be attempted from that trainer unless the data is reset.  
+In this mod two key terms are used, Battles and Rematches, Battles are the first battle the player attempts with each trainer and can only be won once, once that battle has been won, if there is a rematch enabled on that trainer, the rematch will become available, otherwise no further battles can be attempted from that trainer unless the data is reset.  
 ## Messages  
 
 ## Special unlock items
