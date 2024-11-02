@@ -27,3 +27,6 @@ A trainer will have multiple messages that it can send based on various states t
 - **post win\*** - displayed after the player has one a battle and they are not able to start another battle.  
 - **busy\*** - displayed if a battle is already underway for this trainer.  
 - **abandoned\*\*** - sent if the player triggers the trainer's abandon condition.  
+
+\* displayed in the trainer UI.  
+\*\* sent directly to the player's chat.  
