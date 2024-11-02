@@ -13,4 +13,4 @@ In this mod two key terms are used, Battles and Rematches, Battles are the first
 If a barrier is set as the unlock item for a battle or rematch, the battle or rematch must be enabled via commands.   
 The barrier will not show up as a valid item if set as the unlock item and will hide the unlock button completely.  
 ### Vs. Seeker
-If a Vs. Seeker is set as the unlock item, then rather than consuming or requiring the item, a charged Vs. Seeker must be held instead, once the battle is unlocked the charge stored in the Vs. Seeker will be removed.  
+If a Vs. Seeker is set as the unlock item, then rather than consuming or requiring the item, a charged Vs. Seeker must be held instead, once the unlock button is pressed the charge stored in the Vs. Seeker will be removed and the battle or rematch will be unlocked.  
