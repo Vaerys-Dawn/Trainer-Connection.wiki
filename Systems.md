@@ -18,7 +18,7 @@ Abandonment will teleport the entity to the trainer's home location and trigger 
 ## Messages  
 A trainer will have multiple messages that it can send based on various states the trainer can be in, the following will explain when each message will be sent and where.  
   
-- "locked": "You'll need to charge your VS Seeker to battle me.",
+- **locked\*** - will be sent if the battle or rematch available to the trainer is locked.
       "welcome": "Alright, rematch time, lets get this battle started.",
       "pre_battle": "Lets go, I'm not going to hold back this time.",
       "reattempt": "Back again for another go? give it your best.",
