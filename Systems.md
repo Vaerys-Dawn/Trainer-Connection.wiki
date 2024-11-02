@@ -20,6 +20,8 @@ A trainer will have multiple messages that it can send based on various states t
   
 - **locked \*** - will be sent if the battle or rematch available to the trainer is locked.  
 - **welcome \*** - displayed if the player has not attempted the battle or rematch yet and no other criteria have been met.  
+- **pre_battle \#** - displayed before the first attempt for the battle/rematch
+- 
       "welcome": "Alright, rematch time, lets get this battle started.",
       "pre_battle": "Lets go, I'm not going to hold back this time.",
       "reattempt": "Back again for another go? give it your best.",
